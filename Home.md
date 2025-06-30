@@ -1,0 +1,10 @@
+Welcome to the phyton1 wiki!
+# Файлын нэрийг өөрчлөх
+mv 22 22.md
+
+# Git-д өөрчлөлтөө нэмэх
+git add 22.md
+git rm 22  # хуучин файлыг хасах
+git commit -m "Rename file from 22 to 22.md"
+git push
+
